@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "HTML Detection Tool",
+    "version": "0.0.1",
+    "description": "Download page html markup.",
+    "permissions": ["scripting", "activeTab"],
+    "icons": {
+        "16": "icons/mole-16.png",
+        "48": "icons/mole-48.png",
+        "128": "icons/mole-128.png"
+    },
+    "action": {
+        "default_icon": {
+            "16": "icons/mole-16.png",
+            "48": "icons/mole-48.png",
+            "128": "icons/mole-128.png"
+        },
+        "default_title": "Click Me",
+        "default_popup": "index.html"
+    },
+    "content_scripts": [
+        {
+            "matches": ["<all_urls>"],
+            "js": ["contentScript.js"]
+        }
+    ]
+}
