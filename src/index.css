@@ -1,0 +1,77 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 300px;
+  height: 300px;
+  background: transparent;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+  flex-direction:  column;
+  background-size: cover;
+  background-position: center;
+}
+
+.popup {
+  width: 300px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: Roboto, sans-serif;
+  font-size: 16px;
+  text-align: center;
+  text-shadow: 2px 2px 2px rgba(0,0,0,0.6);
+  overflow: hidden;
+}
+
+
+.btn {
+  background-color: #66bcbf;
+  color: #000;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+
+.btn:hover {
+  background-color: #000;
+  color: #fff;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+  transform: translateY(-2px);
+}
+
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+
+.footer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0;
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+}
